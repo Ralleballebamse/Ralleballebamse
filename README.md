@@ -1,12 +1,12 @@
 <h1 align="center">Rasmus Rolin</h1>
-<p align="center">Software Development Student · Java & Python</p>
+<p align="center">Data Science Student · Java & Python</p>
 <p align="center">Kristianstad, Sweden · Graduating June 2027</p>
 
 ---
 
 ### About me
 
-I'm studying Datasystemutveckling at Kristianstad University and preparing for my first junior developer role. I enjoy solving problems, building applications and collaborating in a team.
+I'm studying Data Science at Kristianstad University and preparing for my first junior developer role. I enjoy solving problems, building applications and collaborating in a team.
 
 My studies and projects cover Java, Python, object-oriented programming, databases and web development.
 
